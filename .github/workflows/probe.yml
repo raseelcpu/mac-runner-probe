@@ -1,0 +1,19 @@
+# اختبار صغير: هل أجهزة GitHub تشتغل لهالحساب؟
+name: اختبار الأجهزة
+
+on:
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "linux ok"
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          sw_vers
+          ls -d /Applications/Xcode*.app
